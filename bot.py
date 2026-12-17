@@ -117,8 +117,7 @@ async def dreamxbotz_start():
     bind_address = "0.0.0.0"
     await web.TCPSite(app, bind_address, PORT).start()
     asyncio.create_task(keep_alive())
-    asyncio.create_task(keep_alive())
-
+    
     try:
         await idle()
     finally:
